@@ -1,0 +1,234 @@
+/* ------------------------------------------------------------
+   Noah Brown — personal site
+   Colors and fonts are set in :root. Change them there.
+   ------------------------------------------------------------ */
+
+:root {
+  --text: #1a1a1a;
+  --muted: #6b6b6b;
+  --rule: #e4e2dd;
+  --bg: #fdfdfb;
+  --link: #1a1a1a;
+  --accent: #2d4a6b;   /* used only on link hover */
+
+  --serif: Charter, "Bitstream Charter", "Sitka Text", Cambria, Georgia, serif;
+  --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+
+  --measure: 40rem;    /* max width of the text column */
+}
+
+*,
+*::before,
+*::after { box-sizing: border-box; }
+
+html {
+  font-size: 18px;
+  -webkit-text-size-adjust: 100%;
+  scroll-behavior: auto;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--serif);
+  line-height: 1.6;
+  text-rendering: optimizeLegibility;
+}
+
+/* ---------- Header ---------- */
+
+.site-header {
+  max-width: var(--measure);
+  margin: 0 auto;
+  padding: 2.5rem 1.5rem 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.75rem 2rem;
+  font-family: var(--sans);
+  font-size: 0.8rem;
+}
+
+.site-name {
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  text-decoration: none;
+  color: var(--text);
+}
+
+.site-header nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 1.25rem;
+}
+
+.site-header nav a {
+  color: var(--muted);
+  text-decoration: none;
+}
+
+.site-header nav a:hover { color: var(--text); }
+
+/* ---------- Main column ---------- */
+
+main {
+  max-width: var(--measure);
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+section {
+  padding: 3.5rem 0 0;
+  scroll-margin-top: 1.5rem;
+}
+
+section + section {
+  border-top: 1px solid var(--rule);
+  margin-top: 3.5rem;
+}
+
+/* ---------- Intro ---------- */
+
+.intro { padding-top: 6rem; }
+
+h1 {
+  font-size: 2.6rem;
+  font-weight: 400;
+  line-height: 1.1;
+  letter-spacing: -0.01em;
+  margin: 0 0 0.6rem;
+}
+
+.affiliation {
+  font-family: var(--sans);
+  font-size: 0.8rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin: 0 0 1.5rem;
+}
+
+.tagline {
+  font-size: 1.2rem;
+  max-width: 32rem;
+  margin: 0;
+}
+
+/* ---------- Section headings ---------- */
+
+h2 {
+  font-family: var(--sans);
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin: 0 0 2rem;
+}
+
+h3 {
+  font-size: 1.2rem;
+  font-weight: 600;
+  line-height: 1.3;
+  margin: 0 0 0.25rem;
+}
+
+p { margin: 0 0 1rem; }
+
+/* ---------- Entries (projects, memos, essays) ---------- */
+
+.entry { margin: 0 0 2.5rem; }
+.entry:last-child { margin-bottom: 0; }
+.entry p:last-child { margin-bottom: 0; }
+
+.meta {
+  font-family: var(--sans);
+  font-size: 0.75rem;
+  color: var(--muted);
+  margin: 0 0 0.75rem;
+}
+
+.links {
+  font-family: var(--sans);
+  font-size: 0.8rem;
+}
+
+.links a + a { margin-left: 1.25rem; }
+
+.placeholder { color: var(--muted); }
+
+/* ---------- Links ---------- */
+
+a {
+  color: var(--link);
+  text-decoration: underline;
+  text-decoration-color: var(--rule);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.2em;
+}
+
+a:hover {
+  color: var(--accent);
+  text-decoration-color: currentColor;
+}
+
+a:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+/* ---------- Contact ---------- */
+
+.contact-list {
+  display: grid;
+  grid-template-columns: 6rem 1fr;
+  gap: 0.6rem 1rem;
+  margin: 0;
+}
+
+.contact-list dt {
+  font-family: var(--sans);
+  font-size: 0.75rem;
+  color: var(--muted);
+  padding-top: 0.25rem;
+}
+
+.contact-list dd {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+/* ---------- Footer ---------- */
+
+.site-footer {
+  max-width: var(--measure);
+  margin: 6rem auto 0;
+  padding: 2rem 1.5rem 3rem;
+  font-family: var(--sans);
+  font-size: 0.75rem;
+  color: var(--muted);
+}
+
+.site-footer p { margin: 0; }
+
+/* ---------- Small screens ---------- */
+
+@media (max-width: 600px) {
+  html { font-size: 17px; }
+  .site-header { padding-top: 1.5rem; flex-direction: column; }
+  .intro { padding-top: 3.5rem; }
+  h1 { font-size: 2.1rem; }
+  section { padding-top: 2.5rem; }
+  section + section { margin-top: 2.5rem; }
+  .contact-list { grid-template-columns: 1fr; gap: 0.1rem; }
+  .contact-list dd { margin-bottom: 0.75rem; }
+}
+
+/* ---------- Print ---------- */
+
+@media print {
+  .site-header nav, .site-footer { display: none; }
+  body { background: #fff; }
+}
