@@ -21,7 +21,7 @@ Source: Deploy from a branch, Branch: `main`, folder `/ (root)`**.
 
 The Private Equity Post-Mortem files are kept in a separate repo,
 [madebynoah/noah-brown-research](https://github.com/madebynoah/noah-brown-research),
-and the Research section links to them there. If you rename those files, update the
+and the Investing section links to them there. If you rename those files, update the
 links in `index.html` to match.
 
 ---
@@ -30,7 +30,7 @@ links in `index.html` to match.
 
 Everything in `[square brackets]` in `index.html` is a placeholder. Search for `[` to find them all:
 
-- Research: the Private Equity Post-Mortem date, type, and description
+- Investing: the Private Equity Post-Mortem date and description
 - About: your bio paragraphs
 - Resume: the "last updated" date
 - Contact: email, LinkedIn, GitHub (delete any line you don't want)
