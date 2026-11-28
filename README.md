@@ -37,7 +37,7 @@ Everything in `[square brackets]` in `index.html` is a placeholder. Search for `
 
 ## 3. Add your PDFs
 
-Put your resume in the `files/` folder as `files/resume.pdf` (or change the link in `index.html`).
+Put your resume in the `files/` folder as `files/Noah_Brown_Resume.pdf` (or change the link in `index.html`).
 
 For future projects you host on the site itself, put the PDFs in `files/` too.
 Use lowercase names with hyphens and no spaces, so the links stay clean.
